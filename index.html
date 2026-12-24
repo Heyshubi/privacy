@@ -66,7 +66,7 @@
   <h1>Keybo — Privacy Policy</h1>
   <p class="meta">
     Application ID: <code>com.aikeyboard.app</code><br>
-    Last updated: 14 December 2026
+    Last updated: 24 December 2026
   </p>
 
   <div class="lead">
@@ -83,7 +83,10 @@
     code), which holds your email address, your plan and up to two
     devices &mdash; never what you type. If you buy Premium, Google Play
     handles the payment and our server keeps the receipt that proves it.
-    Nothing is sold, and nothing is used for ads.</p>
+    Nothing is sold. To measure our own ads, from version 2.48.0 the app
+    tells Meta when it is opened, when you first log in and when you start a
+    trial or buy Premium &mdash; never what you type (see
+    <a href="#analytics">Analytics, advertising and tracking</a>).</p>
   </div>
 
   <h2>Who this is from</h2>
@@ -442,6 +445,12 @@
     them about who you are or what you wrote.
   </p>
   <p>
+    From version 2.48.0, beside the installation number it keeps where the
+    app was installed from (see <a href="#analytics">Analytics, advertising and tracking</a>), and,
+    for each purchase, that same kind of source, so purchases can be counted
+    by where they came from.
+  </p>
+  <p>
     If you enter a promo code, the code is sent to our server to be checked and
     the result recorded against that same number. Nothing else about you
     is involved.
@@ -504,8 +513,12 @@
     emails go out through Google's Gmail service. Neither our server nor the app keeps your messages after answering.
   </p>
   <p>
-    Nothing is sold, rented, or shared with anyone else. Nothing is used for
-    advertising, and nothing is used to build a profile of you.
+    Nothing is sold or rented. The only thing shared for advertising is
+    described under <a href="#analytics">Analytics, advertising and
+    tracking</a>: from version 2.48.0, Meta learns that the app was opened, a
+    first login, and a trial or purchase, so we can tell which of our ads
+    work. Nothing you
+    type, say or send is ever part of it.
   </p>
 
   <h2>What the keyboard learns as you type</h2>
@@ -581,18 +594,68 @@
     when you tap Reply.</li>
     <li><strong>Google Play billing</strong> — only to buy or restore
     Premium.</li>
+    <li><strong>Install referrer</strong> (from version 2.48.0) — Google
+    Play tells the app which link it was installed from. See below.</li>
+    <li><strong>Advertising ID</strong> (from version 2.48.0) — read by
+    Meta's app-events library, only in the app's own screens, so Meta can tell which ad an install or a
+    purchase came from. You can delete or reset it in your phone's settings
+    (Settings &rsaquo; Google &rsaquo; Ads, or Settings &rsaquo; Privacy
+    &rsaquo; Ads).</li>
   </ul>
   <p>
     The app asks for no other permissions. It cannot read your contacts, your
     location, your photos or your files.
   </p>
 
-  <h2>Analytics, advertising and tracking</h2>
+  <h2 id="analytics">Analytics, advertising and tracking</h2>
   <p>
-    There are none. The app contains no analytics library, no advertising
-    library, no crash reporter and no third-party trackers of any kind. The
-    only figures we look at are the counts our own server keeps, described
-    above.
+    The keyboard itself has no analytics, no advertising and no trackers, and
+    nothing below ever runs while you type. There is no crash reporter.
+  </p>
+  <p>
+    <strong>Where the app came from.</strong> From version 2.48.0, the first
+    time you open the app after agreeing to the Terms, it asks Google Play
+    which link it was installed from &mdash; a search
+    on Google Play, a link on our website or profile, or an ad &mdash; and
+    sends that to our server once, with the installation number. We use it
+    only to count how many installs and purchases each kind of source brings.
+    Only the kind of source and the link's campaign name are kept.
+  </p>
+  <p>
+    <strong>Measuring our own ads.</strong> KEYBO shows no ads. We do
+    advertise KEYBO on Facebook and Instagram, and from version 2.48.0 the
+    KEYBO app contains Meta's software (the core of the Facebook SDK: no
+    Facebook login, no sharing), so that we can see whether those ads work.
+    Earlier versions do not contain it and send Meta nothing. Version 2.48.0
+    and later send Meta four events and no others:
+  </p>
+  <ul>
+    <li>the KEYBO app was opened;</li>
+    <li>somebody logged in for the first time on this install;</li>
+    <li>a free trial started, with the plan's price and currency;</li>
+    <li>a paid plan was bought, with its price and currency.</li>
+  </ul>
+  <p>
+    With each event Meta receives your phone's advertising ID, the app's
+    version, and general details of the phone such as its model, Android
+    version, language, time zone, mobile network and screen size. As with any
+    connection, Meta also sees the IP address it comes from. Meta handles
+    this under its own
+    <a href="https://www.facebook.com/privacy/policy/">privacy policy</a>.
+  </p>
+  <p>
+    <strong>Never sent to Meta:</strong> anything you type, say, copy or
+    share, your messages, any question or answer, your name, your email
+    address, your KEYBO account or the installation number. Meta's software
+    runs only in the app's own screens, never in the keyboard or the floating
+    mic, and nothing starts before you agree to the Terms. Its automatic event
+    logging is switched off, and so are its parts that read screens, text
+    boxes and taps. Delete or reset your advertising ID in your phone's
+    settings and Meta can no longer connect these events to other apps or ads.
+  </p>
+  <p>
+    Apart from these, the only figures we look at are the counts our own
+    server keeps, described above.
   </p>
 
   <h2>Children</h2>
@@ -615,6 +678,8 @@
     in a chat to forget that chat, or uninstall the app to forget all of them.
     Switching Chat context off keeps them on the phone, unused, until you
     switch it back on.</li>
+    <li><strong>Stop ad measurement</strong> — delete or reset your
+    advertising ID in your phone's settings.</li>
     <li><strong>Remove everything</strong> — uninstalling the app deletes
     every setting it stored. The installation number comes back the same if
     you reinstall on this phone; to have our record of it deleted, see below.</li>
